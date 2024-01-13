@@ -1,5 +1,0 @@
-![Logo](https://github.com/NotAGanesh/OptiNa/blob/main/Assets/logo_title.png?raw=true)
-
-
-# Information
->The modpack aims to recreate the features of the popular OptiFine mod in Fabric using [Sodium](https://modrinth.com/mod/sodium). OptiFine features such as HD Textures, Custom Models, CIT models, OptiFine cape and Cloaks, Shaders, OptiFine zoom, Model Gap Fix,Dynamic Lights and more are supported,The modpack is compatible with [Minecraft: Java Edition ](https://minecraft.wiki/w/Java_Edition)(Fabric) and is faster than Vanilla/OptiFine, thanks the to modern mods like Lithium, Sodium, Dynamic FPS, Memory Leak Fix, and Spark,OptiNa is lightweight and supports all OptiFine features like OptiFine zoom, HD textures, custom models, OptiFine cape, OptiFine holiday cloaks, FPS boost, and more, One bonus feature of OptiNa is that it updates faster than OptiFine with new versions
