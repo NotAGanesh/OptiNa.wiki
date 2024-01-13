@@ -19,11 +19,6 @@ OptiNa Supported All OptiFine Features Like OptiFine Zoom,HD Textures,Custom Mod
 you can Download/Update **Shaders**,**Texture Packs** and **Data Packs** In-Game 
 using [Resourcify](https://modrinth.com/mod/resourcify) (Mod) By **DeDimandPro**
 
-<details>
-<summary>📥How to Install</summary>
-Downlaod <a href="https://modrinth.com/app/" rel="nofollow"><strong>Modrinth App</strong></a>
-than go to <strong>Modrinth App</strong> and Search <strong>OptiNa (Fabric)</strong>
-</details>
 
 
 <details>
