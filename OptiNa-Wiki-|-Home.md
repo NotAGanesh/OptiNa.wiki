@@ -1,4 +1,4 @@
-![Logo](https://github.com/NotAGanesh/OptiNa/blob/main/Assets/logo_title.png?raw=true)
+![Logo](https://raw.githubusercontent.com/NotAGanesh/OptiNa/94ab78772e0031568a310e5ac43e3eb5e2da87ca/Assets/OptiNa%20Logo.svg)
 <br>
 <br>
 ![Information](https://raw.githubusercontent.com/NotAGanesh/OptiNa/main/Assets/information_templete.png)
